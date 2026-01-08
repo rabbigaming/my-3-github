@@ -1,6 +1,9 @@
 # one time each project start git
 git init
+# 2. evrey time to add
 git add .
+# every time you commit
+
 git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/rabbigaming/my-3-github.git
